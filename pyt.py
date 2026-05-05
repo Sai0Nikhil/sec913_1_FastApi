@@ -1,0 +1,5 @@
+print("Welcome to section S9")
+print("\n name : Abdul kareem \n ID : 30144")
+print('hi "this is my text" ')
+print(" hi \"this is my text\" ") 
+print("\nThis is \"BBSE & DBD\", This is Elango sir\'s class")
